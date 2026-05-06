@@ -1,0 +1,10 @@
+let username = "my name";
+let bonusBalance = 1000;
+console.log("Пользователь:", username);
+console.log("Баланс:", bonusBalance);
+let addBonus = 0;
+let removeBonus = 0;
+addBonus = (Math.floor(7 / 2) + 1) * 50;
+removeBonus = 7 * 3;
+bonusBalance = bonusBalance + addBonus - removeBonus;
+console.log("Баланс спустя неделю:", bonusBalance);
