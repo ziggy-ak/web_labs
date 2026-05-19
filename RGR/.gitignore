@@ -1,0 +1,17 @@
+
+backend/venv/
+backend/__pycache__/
+backend/*.db
+backend/uploads/*.mp4
+backend/uploads/*.avi
+backend/thumbnails/*.jpg
+backend/thumbnails/*.png
+
+frontend/video-front/node_modules/
+frontend/video-front/build/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
